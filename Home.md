@@ -1,0 +1,2 @@
+# Antes de instalar KernelOS 
+ASEGURATE DE TENER SECURE BOOT DESHABILITADO Esta puede ser una opción individual (enable/disable) o una lista de keys que pueden borrarse ¿que es KernelOS? KernelOS es un sistema operativo customizado basado en windows 10 version 1809
